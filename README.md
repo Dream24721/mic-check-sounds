@@ -1,0 +1,13 @@
+# MIC CHECK sound pack
+
+Original sounds made for the MIC CHECK rhythm game (CMU CS Academy).
+All sounds were generated from scratch; nothing is sampled from other games or songs.
+
+- `riff/` - player voice ("bee", "dah"), C4 to B5
+- `vex/` - opponent voice ("doh", "yeah"), C3 to B4
+- `synth/`, `chip/` - lead instruments, C4 to B5
+- `bass/` - bass, C2 to B3
+- `chords/` - Am, C, Dm, Em, F, G, E
+- `drums/` - kick, snare, clap, hat, openhat, crash, tom
+
+Sharp notes use `s`, for example `Cs4` is C-sharp 4.
