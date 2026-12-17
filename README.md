@@ -18,5 +18,8 @@ All sounds were generated from scratch; nothing is sampled from other games or s
 - `bell/` - bells, C4 to B5
 - `echo/` - Week 5 opponent voice ("bee", "dah" with echo), C4 to B5
 - `super/` - supersaw lead, C4 to B5
+- `jinx/` - Week 6 opponent voice ("nee", "ha"), C4 to B5
+- `musicbox/` - music box, C4 to B5
+- `accordion/` - accordion, C4 to B5
 
 Sharp notes use `s`, for example `Cs4` is C-sharp 4.
