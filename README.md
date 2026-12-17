@@ -24,5 +24,8 @@ All sounds were generated from scratch; nothing is sampled from other games or s
 - `ronin/` - Week 7 opponent voice ("hah", "yo"), C4 to B5
 - `koto/` - koto, C4 to B5
 - `flute/` - bamboo flute, C4 to B5
+- `brine/` - Week 8 opponent voice ("yar", "ho"), C4 to B5
+- `steelpan/` - steel drum, C4 to B5
+- `marimba/` - marimba, C4 to B5
 
 Sharp notes use `s`, for example `Cs4` is C-sharp 4.
