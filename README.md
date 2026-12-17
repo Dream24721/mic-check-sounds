@@ -16,5 +16,7 @@ All sounds were generated from scratch; nothing is sampled from other games or s
 - `maestro/` - Week 4 opponent voice ("oh", "ah"), C3 to B4
 - `strings/` - string section, C4 to B5
 - `bell/` - bells, C4 to B5
+- `echo/` - Week 5 opponent voice ("bee", "dah" with echo), C4 to B5
+- `super/` - supersaw lead, C4 to B5
 
 Sharp notes use `s`, for example `Cs4` is C-sharp 4.
