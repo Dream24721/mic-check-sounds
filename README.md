@@ -21,5 +21,8 @@ All sounds were generated from scratch; nothing is sampled from other games or s
 - `jinx/` - Week 6 opponent voice ("nee", "ha"), C4 to B5
 - `musicbox/` - music box, C4 to B5
 - `accordion/` - accordion, C4 to B5
+- `ronin/` - Week 7 opponent voice ("hah", "yo"), C4 to B5
+- `koto/` - koto, C4 to B5
+- `flute/` - bamboo flute, C4 to B5
 
 Sharp notes use `s`, for example `Cs4` is C-sharp 4.
