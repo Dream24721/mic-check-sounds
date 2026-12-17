@@ -8,10 +8,13 @@ All sounds were generated from scratch; nothing is sampled from other games or s
 - `synth/`, `chip/` - lead instruments, C4 to B5
 - `bass/` - bass, C2 to B3
 - `chords/` - Am, C, Dm, Em, F, G, E
-- `drums/` - kick, snare, clap, hat, openhat, crash, tom, thunder
+- `drums/` - kick, snare, clap, hat, openhat, crash, tom, thunder, gong
 - `nova/` - Week 2 opponent voice ("beep", "bop"), C4 to B5
 - `pluck/` - plucked lead, C4 to B5
 - `tempest/` - Week 3 opponent voice ("la", "ha"), C4 to B5
 - `organ/` - organ lead, C4 to B5
+- `maestro/` - Week 4 opponent voice ("oh", "ah"), C3 to B4
+- `strings/` - string section, C4 to B5
+- `bell/` - bells, C4 to B5
 
 Sharp notes use `s`, for example `Cs4` is C-sharp 4.
