@@ -27,5 +27,8 @@ All sounds were generated from scratch; nothing is sampled from other games or s
 - `brine/` - Week 8 opponent voice ("yar", "ho"), C4 to B5
 - `steelpan/` - steel drum, C4 to B5
 - `marimba/` - marimba, C4 to B5
+- `specter/` - Week 9 opponent voice ("ooh", "wah"), C4 to B5
+- `harpsi/` - harpsichord, C4 to B5
+- `theremin/` - theremin, C4 to B5
 
 Sharp notes use `s`, for example `Cs4` is C-sharp 4.
