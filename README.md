@@ -30,5 +30,8 @@ All sounds were generated from scratch; nothing is sampled from other games or s
 - `specter/` - Week 9 opponent voice ("ooh", "wah"), C4 to B5
 - `harpsi/` - harpsichord, C4 to B5
 - `theremin/` - theremin, C4 to B5
+- `blaze/` - Week 10 opponent voice ("yeah", "rah"), C4 to B5
+- `guitar/` - distorted power-chord guitar, C4 to B5
+- `brass/` - synth brass, C4 to B5
 
 Sharp notes use `s`, for example `Cs4` is C-sharp 4.
