@@ -35,3 +35,7 @@ All sounds were generated from scratch; nothing is sampled from other games or s
 - `brass/` - synth brass, C4 to B5
 
 Sharp notes use `s`, for example `Cs4` is C-sharp 4.
+
+## Overhaul (full tracks)
+- `tracks/` - full mixed songs (instrumental + opponent vocals), one mp3 per song
+- `riff2/` - Riff's new vocal clips ("bee", "dah"), C4 to B5, played live when you hit a note
